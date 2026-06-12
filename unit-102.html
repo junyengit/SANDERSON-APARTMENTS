@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit 102 — Sanderson Apartments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="unit.css" />
+</head>
+<body class="unit-page">
+
+  <!-- NAV -->
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Sanderson<span>Apartments</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#units">Availability</a></li>
+        <li><a href="index.html#amenities">Amenities</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="index.html#apply" class="nav-cta">Apply Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <ul>
+      <li><a href="index.html#about" class="mobile-link">About</a></li>
+      <li><a href="index.html#units" class="mobile-link">Availability</a></li>
+      <li><a href="index.html#amenities" class="mobile-link">Amenities</a></li>
+      <li><a href="index.html#contact" class="mobile-link">Contact</a></li>
+      <li><a href="index.html#apply" class="mobile-link">Apply Now</a></li>
+    </ul>
+  </div>
+
+  <!-- UNIT HERO -->
+  <section class="unit-hero">
+    <div class="unit-hero-main">
+      <img src="photos/102/photo1.png" alt="Unit 102 main photo" id="heroMain" />
+      <button class="hero-nav prev" id="heroPrev">&#8249;</button>
+      <button class="hero-nav next" id="heroNext">&#8250;</button>
+      <div class="hero-counter" id="heroCounter">1 / 10</div>
+    </div>
+    <div class="unit-thumbs" id="thumbRail">
+      <img src="photos/102/photo1.png"  alt="" class="thumb active" data-idx="0" />
+      <img src="photos/102/photo2.png"  alt="" class="thumb" data-idx="1" />
+      <img src="photos/102/photo3.png"  alt="" class="thumb" data-idx="2" />
+      <img src="photos/102/photo4.png"  alt="" class="thumb" data-idx="3" />
+      <img src="photos/102/photo5.png"  alt="" class="thumb" data-idx="4" />
+      <img src="photos/102/photo6.png"  alt="" class="thumb" data-idx="5" />
+      <img src="photos/102/photo7.png"  alt="" class="thumb" data-idx="6" />
+      <img src="photos/102/photo8.png"  alt="" class="thumb" data-idx="7" />
+      <img src="photos/102/photo9.png"  alt="" class="thumb" data-idx="8" />
+      <img src="photos/102/photo10.png" alt="" class="thumb" data-idx="9" />
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose">✕</button>
+    <button class="lb-nav prev" id="lbPrev">&#8249;</button>
+    <img src="" alt="" id="lbImg" />
+    <button class="lb-nav next" id="lbNext">&#8250;</button>
+    <div class="lb-counter" id="lbCounter"></div>
+  </div>
+
+  <!-- UNIT DETAILS -->
+  <section class="unit-details">
+    <div class="container split">
+      <div class="split-text">
+        <a href="index.html#units" class="back-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          Back to All Units
+        </a>
+        <p class="label" style="margin-top:1.5rem">Ground Floor · Available Now</p>
+        <h2>Unit 102</h2>
+        <p>A well-appointed ground-floor residence at 400 S. Berendo St. Featuring an updated kitchen and comfortable living spaces with easy building access.</p>
+
+        <div class="detail-grid">
+          <div class="detail-item">
+            <span class="detail-label">Floor</span>
+            <span class="detail-val">Ground (1st)</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Status</span>
+            <span class="detail-val available">Available</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Address</span>
+            <span class="detail-val">400 S. Berendo St., LA 90020</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Lease</span>
+            <span class="detail-val">12-Month</span>
+          </div>
+        </div>
+
+        <h4 style="margin-top:2.5rem; font-family:var(--ff-serif); font-size:1.3rem;">Unit Features</h4>
+        <ul class="unit-features" style="margin-top:1rem">
+          <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Updated kitchen</li>
+          <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Central air &amp; heat</li>
+          <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Ground-floor convenience</li>
+          <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Secure building access</li>
+        </ul>
+
+        <div class="unit-cta-block">
+          <a href="tel:8005256989" class="btn btn-primary btn-large">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.02z"/></svg>
+            Call 800.525.6989
+          </a>
+          <a href="mailto:rvrleasing@gmail.com?subject=Inquiry — Unit 102, Sanderson Apartments" class="btn btn-outline btn-large">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Email About This Unit
+          </a>
+        </div>
+      </div>
+
+      <div class="split-visual">
+        <div class="map-embed">
+          <iframe
+            title="Sanderson Apartments location"
+            src="https://maps.google.com/maps?q=400+S+Berendo+St+Los+Angeles+CA+90020&output=embed"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <p class="map-caption">400 S. Berendo St., Los Angeles, CA 90020</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Sanderson Apartments</p>
+        <p>400 S. Berendo St., Los Angeles, CA 90020</p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:8005256989">800.525.6989</a>
+        <a href="mailto:rvrleasing@gmail.com">rvrleasing@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Sanderson Apartments. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="unit.js"></script>
+</body>
+</html>

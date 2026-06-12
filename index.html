@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanderson Apartments — Los Angeles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Sanderson<span>Apartments</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#units">Availability</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#apply" class="nav-cta">Apply Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#units" class="mobile-link">Availability</a></li>
+      <li><a href="#amenities" class="mobile-link">Amenities</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+      <li><a href="#apply" class="mobile-link">Apply Now</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">400 S. Berendo St. · Los Angeles, CA 90020</p>
+      <h1>Refined Living<br /><em>in the Heart of LA</em></h1>
+      <p class="hero-sub">Thoughtfully designed residences where timeless style meets city convenience.</p>
+      <div class="hero-buttons">
+        <a href="#units" class="btn btn-primary">View Available Units</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container split">
+      <div class="split-text">
+        <p class="label">About Us</p>
+        <h2>A Place to Call Home</h2>
+        <p>Sanderson Apartments offers a curated collection of residences in one of Los Angeles's most vibrant neighborhoods. Steps from Koreatown dining, cultural landmarks, and major transit lines, life here puts the best of the city within effortless reach.</p>
+        <p>Each home is finished with care — generous natural light, thoughtful layouts, and the quiet details that make everyday living feel exceptional.</p>
+        <a href="#units" class="btn btn-outline">See Available Units</a>
+      </div>
+      <div class="split-visual">
+        <div class="building-card">
+          <div class="building-stat"><span>400</span><small>S. Berendo St.</small></div>
+          <div class="divider-v"></div>
+          <div class="building-stat"><span>90020</span><small>Los Angeles, CA</small></div>
+          <div class="divider-v"></div>
+          <div class="building-stat"><span>2</span><small>Units Available</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNITS -->
+  <section id="units" class="bg-light">
+    <div class="container">
+      <p class="label center">Availability</p>
+      <h2 class="center">Currently Available Units</h2>
+      <p class="section-sub center">Two exceptional residences are available now. Schedule a tour to see them in person.</p>
+      <div class="units-grid">
+
+        <div class="unit-card">
+          <div class="unit-photo" data-carousel>
+            <div class="carousel-track">
+              <img src="photos/102/photo1.png" alt="Unit 102 — photo 1" loading="lazy" />
+              <img src="photos/102/photo2.png" alt="Unit 102 — photo 2" loading="lazy" />
+              <img src="photos/102/photo3.png" alt="Unit 102 — photo 3" loading="lazy" />
+              <img src="photos/102/photo4.png" alt="Unit 102 — photo 4" loading="lazy" />
+              <img src="photos/102/photo5.png" alt="Unit 102 — photo 5" loading="lazy" />
+              <img src="photos/102/photo6.png" alt="Unit 102 — photo 6" loading="lazy" />
+              <img src="photos/102/photo7.png" alt="Unit 102 — photo 7" loading="lazy" />
+              <img src="photos/102/photo8.png" alt="Unit 102 — photo 8" loading="lazy" />
+              <img src="photos/102/photo9.png" alt="Unit 102 — photo 9" loading="lazy" />
+              <img src="photos/102/photo10.png" alt="Unit 102 — photo 10" loading="lazy" />
+            </div>
+            <button class="carousel-btn prev" aria-label="Previous photo">&#8249;</button>
+            <button class="carousel-btn next" aria-label="Next photo">&#8250;</button>
+            <div class="carousel-dots"></div>
+            <div class="unit-photo-badge">Available</div>
+          </div>
+          <div class="unit-body">
+            <div class="unit-number">Unit 102</div>
+            <div class="unit-floor">Ground Floor</div>
+            <ul class="unit-features">
+              <li>
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                Updated kitchen
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                Central air &amp; heat
+              </li>
+            </ul>
+            <div class="unit-actions">
+              <a href="unit-102.html" class="btn btn-primary">View Unit</a>
+              <a href="tel:8005256989" class="btn btn-outline">Call to Inquire</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="unit-card featured">
+          <div class="unit-photo" data-carousel>
+            <div class="carousel-track">
+              <img src="photos/305/photo1.png" alt="Unit 305 — photo 1" loading="lazy" />
+              <img src="photos/305/photo2.png" alt="Unit 305 — photo 2" loading="lazy" />
+              <img src="photos/305/photo3.png" alt="Unit 305 — photo 3" loading="lazy" />
+              <img src="photos/305/photo4.png" alt="Unit 305 — photo 4" loading="lazy" />
+              <img src="photos/305/photo5.png" alt="Unit 305 — photo 5" loading="lazy" />
+            </div>
+            <button class="carousel-btn prev" aria-label="Previous photo">&#8249;</button>
+            <button class="carousel-btn next" aria-label="Next photo">&#8250;</button>
+            <div class="carousel-dots"></div>
+            <div class="unit-photo-badge">Available</div>
+            <div class="unit-photo-tag">Popular</div>
+          </div>
+          <div class="unit-body">
+            <div class="unit-number">Unit 305</div>
+            <div class="unit-floor">Third Floor</div>
+            <ul class="unit-features">
+              <li>
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                Updated kitchen
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                Central air &amp; heat
+              </li>
+            </ul>
+            <div class="unit-actions">
+              <a href="unit-305.html" class="btn btn-primary">View Unit</a>
+              <a href="tel:8005256989" class="btn btn-outline">Call to Inquire</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AMENITIES -->
+  <section id="amenities">
+    <div class="container">
+      <p class="label center">Community</p>
+      <h2 class="center">Amenities &amp; Features</h2>
+      <div class="amenities-grid">
+        <div class="amenity">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h4>Secure Building</h4>
+          <p>Controlled entry and on-site management for your peace of mind.</p>
+        </div>
+        <div class="amenity">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <h4>On-Site Parking</h4>
+          <p>Dedicated parking spaces available for residents.</p>
+        </div>
+        <div class="amenity">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+          </div>
+          <h4>Prime Location</h4>
+          <p>Steps from Metro, dining, and the best of Koreatown &amp; Mid-Wilshire.</p>
+        </div>
+        <div class="amenity">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h4>Responsive Management</h4>
+          <p>Dedicated leasing and maintenance team available when you need us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLY -->
+  <section id="apply" class="bg-dark">
+    <div class="container">
+      <p class="label center light">Ready to Apply?</p>
+      <h2 class="center light">Start Your Application</h2>
+      <p class="section-sub center light">Call us directly to speak with a leasing specialist, or send us a message and we'll get back to you promptly.</p>
+      <div class="apply-actions">
+        <a href="tel:8005256989" class="btn btn-gold btn-large">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.02z"/></svg>
+          Call 800.525.6989
+        </a>
+        <a href="mailto:rvrleasing@gmail.com?subject=Unit Inquiry — Sanderson Apartments" class="btn btn-ghost-light btn-large">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Email Us
+        </a>
+      </div>
+      <p class="apply-note">Or contact us about units <strong>102</strong> or <strong>305</strong> — both available now.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container split">
+      <div class="split-text">
+        <p class="label">Contact &amp; Location</p>
+        <h2>Get in Touch</h2>
+        <div class="contact-info">
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <strong>Address</strong>
+              <p>400 S. Berendo St.<br />Los Angeles, CA 90020</p>
+            </div>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.02z"/></svg>
+            <div>
+              <strong>Phone</strong>
+              <p><a href="tel:8005256989">800.525.6989</a></p>
+            </div>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:rvrleasing@gmail.com">rvrleasing@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <div>
+              <strong>Always Available</strong>
+              <p>Our phone line is available <strong>24/7</strong> — call us anytime, day or night, and we'll be happy to help.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="split-visual">
+        <div class="map-embed">
+          <iframe
+            title="Sanderson Apartments location"
+            src="https://maps.google.com/maps?q=400+S+Berendo+St+Los+Angeles+CA+90020&output=embed"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Sanderson Apartments</p>
+        <p>400 S. Berendo St., Los Angeles, CA 90020</p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:8005256989">800.525.6989</a>
+        <a href="mailto:rvrleasing@gmail.com">rvrleasing@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Sanderson Apartments. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
