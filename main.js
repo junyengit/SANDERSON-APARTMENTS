@@ -51,6 +51,16 @@ document.querySelectorAll('[data-carousel]').forEach(carousel => {
   });
 });
 
+// Unit type tabs
+document.querySelectorAll('.unit-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.unit-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
+  });
+});
+
 // Fade-in on scroll
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
